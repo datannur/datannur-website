@@ -21,7 +21,7 @@ const pages = defineCollection({
     bg: z.enum(['city']).optional(),
     // body images without shadow or rounded corners (diagrams)
     plainImages: z.boolean().optional(),
-    // contact block (email, phone, GitHub) shown after the content
+    // contact block (email, GitHub) shown after the content
     contactBlock: z.boolean().optional(),
     // structured blocks of the homepage
     hero: z

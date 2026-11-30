@@ -62,7 +62,7 @@ a small teal kicker line, the rest as the main heading — inside a single
 ### Optional frontmatter blocks
 
 - `bg: city` — city photo background (contact page, homepage bottom)
-- `contactBlock: true` — email / phone / GitHub block after the content
+- `contactBlock: true` — email / GitHub block after the content
 - `plainImages: true` — body images without shadow or border radius
 - `plans:` — support plan cards (support page)
 - `hero:`, `pillars:`, `gallery:`, `partners:` — rich homepage sections

@@ -7,7 +7,6 @@ export const defaultLang: Lang = 'en'
 export const site = {
   name: 'datannur',
   email: 'contact@datannur.com',
-  phone: '+41 21 510 21 21',
   github: 'https://github.com/datannur/datannur',
   docs: 'https://docs.datannur.com',
 }

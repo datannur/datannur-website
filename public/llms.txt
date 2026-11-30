@@ -27,7 +27,7 @@ and Italian (/it/); every page exists in the four languages.
 - [Partners](https://datannur.com/partners/): the partner ecosystem (consultants, integrators)
 - [Support](https://datannur.com/support/): vendor support plans
 - [Project](https://datannur.com/project/): origins, open-source approach and vendor model
-- [Contact](https://datannur.com/contact/): email, phone, GitHub
+- [Contact](https://datannur.com/contact/): email, GitHub
 
 ## Documentation
 
